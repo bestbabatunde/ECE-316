@@ -1,0 +1,20 @@
+
+*** Running vivado
+    with args -log rising_edge_detector.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source rising_edge_detector.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Tue Oct 21 17:44:28 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source rising_edge_detector.tcl -notrace
+Command: synth_design -top rising_edge_detector -part xc7a35tcpg236-1
+0 Infos, 0 Warnings, 0 Critical Warnings and 1 Errors encountered.
+synth_design failed
+ERROR: [Common 17-1293] The path 'C:/Users/bestt/OneDrive/Documents/Education/UG/UG Fall 2025/ECE 316/Lab 4 part ii/Lab 4 part ii.cache/wt' already exists, is a directory, but is not writable.
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 21 17:44:34 2025...
